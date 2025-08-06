@@ -9,4 +9,8 @@ openai
 chromadb
 google-generativeai
 pytesseract
-Pillow 
+Pillow
+matplotlib
+networkx
+graphviz
+diagrams 
